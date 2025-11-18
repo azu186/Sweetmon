@@ -1,0 +1,12 @@
+{
+  "klass": "Group",
+  "id": 36,
+  "dbSymbol": "group_36",
+  "encounters": [],
+  "vsType": "simple",
+  "systemTag": "Grass",
+  "terrainTag": 0,
+  "customConditions": [],
+  "tool": null,
+  "stepsAverage": 30
+}

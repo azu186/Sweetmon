@@ -1,0 +1,21 @@
+{
+  "klass": "Type",
+  "id": 2,
+  "dbSymbol": "fire",
+  "textId": 9,
+  "damageTo": [
+    {
+      "defensiveType": "fire",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "bug",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "ground",
+      "factor": 2
+    }
+  ],
+  "color": "#ff007b"
+}

@@ -1,0 +1,33 @@
+{
+  "klass": "Type",
+  "id": 10,
+  "dbSymbol": "flying",
+  "textId": 2,
+  "damageTo": [
+    {
+      "defensiveType": "electric",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "fighting",
+      "factor": 2
+    },
+    {
+      "defensiveType": "water",
+      "factor": 2
+    },
+    {
+      "defensiveType": "flying",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "rock",
+      "factor": 2
+    },
+    {
+      "defensiveType": "ice",
+      "factor": 0.5
+    }
+  ],
+  "color": "#dca774"
+}

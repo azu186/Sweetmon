@@ -1,0 +1,29 @@
+{
+  "klass": "Type",
+  "id": 7,
+  "dbSymbol": "fighting",
+  "textId": 1,
+  "damageTo": [
+    {
+      "defensiveType": "poison",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "flying",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "fire",
+      "factor": 2
+    },
+    {
+      "defensiveType": "fighting",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "psychic",
+      "factor": 2
+    }
+  ],
+  "color": "#fe95d2"
+}

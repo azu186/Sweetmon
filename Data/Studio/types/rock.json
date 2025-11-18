@@ -1,0 +1,33 @@
+{
+  "klass": "Type",
+  "id": 13,
+  "dbSymbol": "rock",
+  "textId": 5,
+  "damageTo": [
+    {
+      "defensiveType": "ice",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "bug",
+      "factor": 2
+    },
+    {
+      "defensiveType": "water",
+      "factor": 2
+    },
+    {
+      "defensiveType": "poison",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "flying",
+      "factor": 0.5
+    },
+    {
+      "defensiveType": "normal",
+      "factor": 2
+    }
+  ],
+  "color": "#d68829"
+}

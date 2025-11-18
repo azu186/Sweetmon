@@ -1,0 +1,588 @@
+{
+  "klass": "Dex",
+  "id": 0,
+  "dbSymbol": "national",
+  "startId": 1,
+  "csv": {
+    "csvFileId": 100063,
+    "csvTextIndex": 0
+  },
+  "creatures": [
+    {
+      "dbSymbol": "chikorita",
+      "form": 0
+    },
+    {
+      "dbSymbol": "bayleef",
+      "form": 0
+    },
+    {
+      "dbSymbol": "meganium",
+      "form": 0
+    },
+    {
+      "dbSymbol": "tepig",
+      "form": 0
+    },
+    {
+      "dbSymbol": "pignite",
+      "form": 0
+    },
+    {
+      "dbSymbol": "emboar",
+      "form": 0
+    },
+    {
+      "dbSymbol": "piplup",
+      "form": 0
+    },
+    {
+      "dbSymbol": "prinplup",
+      "form": 0
+    },
+    {
+      "dbSymbol": "empoleon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "dwebble",
+      "form": 0
+    },
+    {
+      "dbSymbol": "crustle",
+      "form": 0
+    },
+    {
+      "dbSymbol": "carbink",
+      "form": 0
+    },
+    {
+      "dbSymbol": "roggenrola",
+      "form": 0
+    },
+    {
+      "dbSymbol": "boldore",
+      "form": 0
+    },
+    {
+      "dbSymbol": "gigalith",
+      "form": 0
+    },
+    {
+      "dbSymbol": "scatterbug",
+      "form": 0
+    },
+    {
+      "dbSymbol": "spewpa",
+      "form": 0
+    },
+    {
+      "dbSymbol": "vivillon",
+      "form": 14
+    },
+    {
+      "dbSymbol": "wooloo",
+      "form": 0
+    },
+    {
+      "dbSymbol": "dubwool",
+      "form": 0
+    },
+    {
+      "dbSymbol": "goomy",
+      "form": 0
+    },
+    {
+      "dbSymbol": "sliggoo",
+      "form": 1
+    },
+    {
+      "dbSymbol": "goodra",
+      "form": 1
+    },
+    {
+      "dbSymbol": "rookidee",
+      "form": 0
+    },
+    {
+      "dbSymbol": "corvisquire",
+      "form": 0
+    },
+    {
+      "dbSymbol": "corviknight",
+      "form": 0
+    },
+    {
+      "dbSymbol": "bunnelby",
+      "form": 0
+    },
+    {
+      "dbSymbol": "diggersby",
+      "form": 0
+    },
+    {
+      "dbSymbol": "slugma",
+      "form": 0
+    },
+    {
+      "dbSymbol": "magcargo",
+      "form": 0
+    },
+    {
+      "dbSymbol": "ponyta",
+      "form": 1
+    },
+    {
+      "dbSymbol": "rapidash",
+      "form": 1
+    },
+    {
+      "dbSymbol": "swablu",
+      "form": 0
+    },
+    {
+      "dbSymbol": "altaria",
+      "form": 0
+    },
+    {
+      "dbSymbol": "spiritomb",
+      "form": 0
+    },
+    {
+      "dbSymbol": "diglett",
+      "form": 0
+    },
+    {
+      "dbSymbol": "dugtrio",
+      "form": 0
+    },
+    {
+      "dbSymbol": "petilil",
+      "form": 0
+    },
+    {
+      "dbSymbol": "lilligant",
+      "form": 0
+    },
+    {
+      "dbSymbol": "pikipek",
+      "form": 0
+    },
+    {
+      "dbSymbol": "trumbeak",
+      "form": 0
+    },
+    {
+      "dbSymbol": "toucannon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "pineco",
+      "form": 0
+    },
+    {
+      "dbSymbol": "forretress",
+      "form": 0
+    },
+    {
+      "dbSymbol": "falinks",
+      "form": 0
+    },
+    {
+      "dbSymbol": "tadbulb",
+      "form": 0
+    },
+    {
+      "dbSymbol": "bellibolt",
+      "form": 0
+    },
+    {
+      "dbSymbol": "nacli",
+      "form": 0
+    },
+    {
+      "dbSymbol": "naclstack",
+      "form": 0
+    },
+    {
+      "dbSymbol": "garganacl",
+      "form": 0
+    },
+    {
+      "dbSymbol": "stufful",
+      "form": 0
+    },
+    {
+      "dbSymbol": "bewear",
+      "form": 0
+    },
+    {
+      "dbSymbol": "orthworm",
+      "form": 0
+    },
+    {
+      "dbSymbol": "numel",
+      "form": 0
+    },
+    {
+      "dbSymbol": "camerupt",
+      "form": 0
+    },
+    {
+      "dbSymbol": "drifloon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "drifblim",
+      "form": 0
+    },
+    {
+      "dbSymbol": "trubbish",
+      "form": 0
+    },
+    {
+      "dbSymbol": "garbodor",
+      "form": 0
+    },
+    {
+      "dbSymbol": "charmander",
+      "form": 0
+    },
+    {
+      "dbSymbol": "charmeleon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "charizard",
+      "form": 0
+    },
+    {
+      "dbSymbol": "litwick",
+      "form": 0
+    },
+    {
+      "dbSymbol": "lampent",
+      "form": 0
+    },
+    {
+      "dbSymbol": "chandelure",
+      "form": 0
+    },
+    {
+      "dbSymbol": "bergmite",
+      "form": 0
+    },
+    {
+      "dbSymbol": "avalugg",
+      "form": 0
+    },
+    {
+      "dbSymbol": "tinkatink",
+      "form": 0
+    },
+    {
+      "dbSymbol": "tinkatuff",
+      "form": 0
+    },
+    {
+      "dbSymbol": "tinkaton",
+      "form": 0
+    },
+    {
+      "dbSymbol": "sewaddle",
+      "form": 0
+    },
+    {
+      "dbSymbol": "swadloon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "leavanny",
+      "form": 0
+    },
+    {
+      "dbSymbol": "shroomish",
+      "form": 0
+    },
+    {
+      "dbSymbol": "breloom",
+      "form": 0
+    },
+    {
+      "dbSymbol": "bulbasaur",
+      "form": 0
+    },
+    {
+      "dbSymbol": "ivysaur",
+      "form": 0
+    },
+    {
+      "dbSymbol": "venusaur",
+      "form": 0
+    },
+    {
+      "dbSymbol": "squirtle",
+      "form": 0
+    },
+    {
+      "dbSymbol": "wartortle",
+      "form": 0
+    },
+    {
+      "dbSymbol": "blastoise",
+      "form": 0
+    },
+    {
+      "dbSymbol": "teddiursa",
+      "form": 0
+    },
+    {
+      "dbSymbol": "ursaring",
+      "form": 0
+    },
+    {
+      "dbSymbol": "ursaluna",
+      "form": 0
+    },
+    {
+      "dbSymbol": "bronzor",
+      "form": 0
+    },
+    {
+      "dbSymbol": "bronzong",
+      "form": 0
+    },
+    {
+      "dbSymbol": "klink",
+      "form": 0
+    },
+    {
+      "dbSymbol": "klang",
+      "form": 0
+    },
+    {
+      "dbSymbol": "klinklang",
+      "form": 0
+    },
+    {
+      "dbSymbol": "gulpin",
+      "form": 0
+    },
+    {
+      "dbSymbol": "swalot",
+      "form": 0
+    },
+    {
+      "dbSymbol": "eevee",
+      "form": 0
+    },
+    {
+      "dbSymbol": "vaporeon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "flareon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "umbreon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "leafeon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "glaceon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "litleo",
+      "form": 0
+    },
+    {
+      "dbSymbol": "pyroar",
+      "form": 0
+    },
+    {
+      "dbSymbol": "shellder",
+      "form": 0
+    },
+    {
+      "dbSymbol": "cloyster",
+      "form": 0
+    },
+    {
+      "dbSymbol": "munna",
+      "form": 0
+    },
+    {
+      "dbSymbol": "musharna",
+      "form": 0
+    },
+    {
+      "dbSymbol": "skorupi",
+      "form": 0
+    },
+    {
+      "dbSymbol": "drapion",
+      "form": 0
+    },
+    {
+      "dbSymbol": "timburr",
+      "form": 0
+    },
+    {
+      "dbSymbol": "gurdurr",
+      "form": 0
+    },
+    {
+      "dbSymbol": "conkeldurr",
+      "form": 0
+    },
+    {
+      "dbSymbol": "shellos",
+      "form": 0
+    },
+    {
+      "dbSymbol": "gastrodon",
+      "form": 0
+    },
+    {
+      "dbSymbol": "lotad",
+      "form": 0
+    },
+    {
+      "dbSymbol": "lombre",
+      "form": 0
+    },
+    {
+      "dbSymbol": "ludicolo",
+      "form": 0
+    },
+    {
+      "dbSymbol": "grimer",
+      "form": 0
+    },
+    {
+      "dbSymbol": "muk",
+      "form": 0
+    },
+    {
+      "dbSymbol": "magnemite",
+      "form": 0
+    },
+    {
+      "dbSymbol": "magneton",
+      "form": 0
+    },
+    {
+      "dbSymbol": "magnezone",
+      "form": 0
+    },
+    {
+      "dbSymbol": "beldum",
+      "form": 0
+    },
+    {
+      "dbSymbol": "metang",
+      "form": 0
+    },
+    {
+      "dbSymbol": "metagross",
+      "form": 0
+    },
+    {
+      "dbSymbol": "flabebe",
+      "form": 0
+    },
+    {
+      "dbSymbol": "floette",
+      "form": 0
+    },
+    {
+      "dbSymbol": "florges",
+      "form": 0
+    },
+    {
+      "dbSymbol": "pichu",
+      "form": 0
+    },
+    {
+      "dbSymbol": "pikachu",
+      "form": 0
+    },
+    {
+      "dbSymbol": "raichu",
+      "form": 0
+    },
+    {
+      "dbSymbol": "axew",
+      "form": 0
+    },
+    {
+      "dbSymbol": "fraxure",
+      "form": 0
+    },
+    {
+      "dbSymbol": "haxorus",
+      "form": 0
+    },
+    {
+      "dbSymbol": "pumpkaboo",
+      "form": 0
+    },
+    {
+      "dbSymbol": "gourgeist",
+      "form": 0
+    },
+    {
+      "dbSymbol": "abra",
+      "form": 0
+    },
+    {
+      "dbSymbol": "kadabra",
+      "form": 0
+    },
+    {
+      "dbSymbol": "alakazam",
+      "form": 0
+    },
+    {
+      "dbSymbol": "tandemaus",
+      "form": 0
+    },
+    {
+      "dbSymbol": "maushold",
+      "form": 0
+    },
+    {
+      "dbSymbol": "farfetch_d",
+      "form": 1
+    },
+    {
+      "dbSymbol": "sirfetch_d",
+      "form": 0
+    },
+    {
+      "dbSymbol": "mime_jr",
+      "form": 0
+    },
+    {
+      "dbSymbol": "mr_mime",
+      "form": 0
+    },
+    {
+      "dbSymbol": "seedot",
+      "form": 0
+    },
+    {
+      "dbSymbol": "nuzleaf",
+      "form": 0
+    },
+    {
+      "dbSymbol": "shiftry",
+      "form": 0
+    }
+  ]
+}
